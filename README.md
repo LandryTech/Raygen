@@ -32,7 +32,7 @@
     Whether you're exploring the fundamentals of computer graphics or developing a retro-style game, Raygen provides a solid foundation for 2D raycasting in Java.
     <br />
     <br />
-    <a href="https://github.com/LandryTech/Raygen"><strong>Explore the docs »</strong></a>
+    <a href="#documentation"><strong>Explore the docs »</strong></a>
     <br />
     <br />
     &middot;
@@ -57,6 +57,18 @@ Raygen is a 2D raycasting engine written in Java, using JFrame for rendering and
 * Java AWT
 * Java Swing
 
+<!-- DOCUMENTATION -->
+## Documentation
+
+Raygen started as a three-person team project for **COMP1050 (Computer Science II)** at Wentworth Institute of Technology. The full project write-up and final presentation are in the [`docs/`](docs/) folder.
+
+| Document | What's Inside |
+|---|---|
+| 📄 [Project Document](docs/COMP1050_Project_Document.pdf) | Project proposal, problem statement, design approach, and technical documentation of the raycasting engine |
+| 📊 [Final Presentation](docs/Raygen_Presentation.pdf) | Slides from the in-class presentation covering the engine's features, interactive learning goals, and performance |
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
 <!-- USAGE -->
 ## Usage
 
@@ -65,6 +77,7 @@ Raygen is designed to be easy to use and extend. Here's a quick guide to get sta
 1. **Clone the Repository**:
    ```bash
    git clone https://github.com/LandryTech/Raygen.git
+   ```
 2. **Run the Application**:
    * Navigate to the project directory and run the <code>Raygen</code> class.
    * The game will start with a map selection menu where you can choose from predefined maps.
@@ -75,6 +88,7 @@ Raygen is designed to be easy to use and extend. Here's a quick guide to get sta
    * **D**: Strafe right
    * **Mouse Movement**: Rotate the player's view
    * **Space**: Open the settings menu to adjust FOV, render distance, and player speed through the in-game settings menu.
+
 <!-- TOP CONTRIBUTORS -->
 ## Top Contributors
 
@@ -135,4 +149,4 @@ Project Link: [https://github.com/LandryTech/Raygen](https://github.com/LandryTe
 [license-shield]: https://img.shields.io/github/license/LandryTech/Raygen.svg?style=for-the-badge
 [license-url]: https://github.com/LandryTech/Raygen/blob/master/LICENSE.txt
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://www.linkedin.com/in/kaden-landry-661506309/
+[linkedin-url]: https://www.linkedin.com/in/kadenlandry
